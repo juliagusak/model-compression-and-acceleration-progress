@@ -66,6 +66,7 @@ Repository to track the progress in model compression and acceleration
 
 ## Knowledge distillation 
 #### Papers
+- Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation (JMLR 2026) [paper](https://jmlr.org/papers/v27/23-0359.html) | [code (R)](https://github.com/LuyangFang/KCas)
 - Learning Efficient Detector with Semi-supervised Adaptive Distillation (arxiv 2019) [paper](https://arxiv.org/abs/1901.00366) | [code (Caffe)](https://github.com/Tangshitao/Semi-supervised-Adaptive-Distillation)
 - Model compression via distillation and quantization (ICLR 2018) [paper](https://arxiv.org/abs/1802.05668) | [code (Pytorch)](https://github.com/antspy/quantized_distillation)
 - Training Shallow and Thin Networks for Acceleration via Knowledge Distillation with Conditional Adversarial Networks (ICLR 2018 workshop)
